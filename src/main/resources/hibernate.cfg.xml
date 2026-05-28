@@ -16,7 +16,7 @@
 
         <!-- Password -->
         <property name="hibernate.connection.password">
-            Umesh2020.v
+            #########
         </property>
         <property name="hibernate.hbm2ddl.auto">update</property>
         <property name="hibernate.show_sql">true</property>
